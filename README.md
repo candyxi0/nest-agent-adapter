@@ -86,7 +86,7 @@ nest-agent doctor
 
 ---
 
-## 三、给同事本地 AI 智能体的操作手册（AI Agent Playbook）
+## 三、给本地 AI 智能体的操作手册（AI Agent Playbook）
 
 如果你是用户的本地 AI 助手（如 Codex、Antigravity、Claude Code 等），被用户要求协助安装、接入或排查 Nest 连接异常，请严格按以下流程执行：
 
