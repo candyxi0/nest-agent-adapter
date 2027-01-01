@@ -1,6 +1,6 @@
-# HideNest 设备代理（`nest-agent`）
+# Nest 设备代理（`nest-agent`）
 
-`nest-agent` 是 HideNest V2 的本地薄适配程序，运行在你自己的电脑上，负责：
+`nest-agent` 是 Nest 的本地薄适配程序，运行在你自己的电脑上，负责：
 
 1. 自动发现本机已安装的 Codex / Antigravity 宿主环境；
 2. 后台常驻并与远端 Nest 控制台保持心跳和指令同步；
