@@ -1,0 +1,20 @@
+{
+  "name": "@hide-nest/nest-agent",
+  "version": "0.0.1",
+  "description": "HideNest V2 thin device agent (nest-agent) for Codex and Antigravity",
+  "type": "module",
+  "bin": {
+    "nest-agent": "./dist/v2-device-agent/cli.js"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "files": [
+    "dist",
+    "README.md"
+  ],
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "1.30.0",
+    "zod": "^3.25 || ^4.0"
+  }
+}
